@@ -1,0 +1,960 @@
+/* 1. تلوين الخلفية الأساسية لصفحة المنتج */
+.mx-auto.max-w-2xl, 
+.lg\:sticky, 
+main,
+section {
+    background-color: #700000 !important;
+}
+
+/* 2. تلوين اسم المنتج للنبيتي أو الأبيض (حسب رغبتك في الخلفية) */
+/* بما أننا جعلنا الخلفية نبيتي، سنحول النصوص للأبيض */
+.product_name, 
+h1, 
+.text-gray-900, 
+.text-\[\#010101\] {
+    color: #ffffff !important;
+}
+
+/* 3. تلوين السعر الحالي (Price) */
+.text-skin-primary, 
+#sale-price {
+    color: #ffffff !important;
+}
+
+/* 4. تلوين السعر القديم (Line-through) ليكون واضحاً */
+.text-\[\#61758A\].line-through {
+    color: #e0e0e0 !important;
+    opacity: 0.8;
+}
+
+/* 5. تلوين زر "اشترِ الآن" (Buy Now) */
+.checkout_btn {
+    background-color: #ffffff !important;
+    color: #700000 !important;
+}
+
+/* 6. تلوين زر "أضف للسلة" (Add to cart) */
+.add_to_cart_btn {
+    border-color: #ffffff !important;
+    color: #ffffff !important;
+    background-color: transparent !important;
+}
+
+/* 7. تلوين عداد الكمية (Quantity Selector) */
+.border.rounded-full.px-2.py-2\.5 {
+    border-color: #ffffff !important;
+    background-color: rgba(255, 255, 255, 0.1) !important;
+}
+
+.border.rounded-full p, 
+.border.rounded-full svg {
+    color: #ffffff !important;
+}
+
+/* 8. تلوين التصنيف الصغير (Category) */
+.text-\[\#61758A\].cursor-pointer {
+    color: #ffd700 !important;
+}
+
+/* 1. إخفاء أي حدود (Borders) من الهيدر والحاوية */
+header.default_header, 
+header.default_header nav, 
+header.default_header div,
+header.default_header button {
+    border: none !important;
+    border-bottom: none !important;
+    outline: none !important;
+    box-shadow: none !important;
+}
+
+/* 2. التأكد من توحيد لون الخلفية تماماً لمنع ظهور فواصل ألوان */
+header.default_header {
+    background-color: #600000 !important;
+    padding-top: 5px !important;    
+    padding-bottom: 5px !important; 
+}
+
+header.default_header nav {
+    background-color: #600000 !important;
+}
+
+/* 3. الحفاظ على تصغير الارتفاع واللوجو */
+header.default_header .lg\:h-16, 
+header.default_header .h-18 {
+    height: 40px !important;
+}
+
+header.default_header img {
+    height: 30px !important;
+}
+
+/* 4. التأكد من بقاء الأيقونات باللون الأبيض */
+header.default_header svg, 
+header.default_header svg path {
+    color: #ffffff !important;
+    fill: #ffffff !important;
+    stroke: #ffffff !important;
+}
+
+/* الكود الشامل لتثبيت وتكبير وتوسيط اللوجو ومنع حركته */
+nav.default_header_container .lg\:h-16.h-18 {
+    height: 60px !important;
+    min-height: 60px !important;
+    max-height: 60px !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    position: relative !important;
+}
+
+nav.default_header_container .flex-1 {
+    flex: 1 1 0% !important;
+    min-width: 0 !important;
+}
+
+.default_header_logo a div.relative.overflow-hidden {
+    height: 85px !important;
+    min-height: 85px !important;
+    max-height: 85px !important;
+    width: auto !important;
+    min-width: 160px !important;
+    transition: none !important;
+    animation: none !important;
+    transform: none !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    overflow: visible !important;
+}
+
+.default_header_logo img[src*="1770146349578015128.gif"] {
+    height: 85px !important;
+    min-height: 85px !important;
+    max-height: 85px !important;
+    width: auto !important;
+    transition: none !important;
+    animation: none !important;
+    transform: none !important;
+    object-fit: contain !important;
+    z-index: 9999 !important;
+}
+
+nav.default_header_container div.hidden.lg\:block.mt-4,
+div[class*="transition-all"][class*="mt-4"] {
+    display: none !important;
+    height: 0 !important;
+    margin: 0 !important;
+}
+
+/* 1. جعل خلفية الفوتر باللون الأبيض */
+.max-w-7xl.mx-auto.px-4.sm\:px-6.lg\:px-8.py-8.lg\:py-12.pb-20,
+footer {
+    background-color: #ffffff !important;
+    color: #131316 !important;
+}
+
+/* 2. ضبط الدوائر الخاصة بالأيقونات (العناوين، الهاتف، الإيميل) */
+div.flex-shrink-0.w-10.h-10.flex.items-center.justify-center.bg-skin-primary.rounded-full {
+    background-color: #ffffff !important;
+    border: 1px solid #700000 !important;
+}
+
+/* 3. جعل الأيقونات نفسها باللون العنابي */
+div.flex-shrink-0.w-10.h-10 svg {
+    color: #700000 !important;
+}
+
+/* 4. ضبط أزرار السوشيال ميديا (فيسبوك، انستجرام، تيك توك) */
+a[href*="facebook"], a[href*="instagram"], a[href*="tiktok"] {
+    background-color: #700000 !important;
+    color: #ffffff !important;
+}
+
+/* 5. ضمان لون الروابط والنصوص الجانبية */
+footer a, footer p, footer h3 {
+    color: #131316 !important;
+}
+
+footer a:hover {
+    color: #700000 !important;
+}
+
+/* 6. ضبط الخطوط الفاصلة بين الأقسام في الموبايل */
+.border-t.border-\[\#E2E2E2\] {
+    border-color: #eeeeee !important;
+}
+
+/* 1. إخفاء مسارات الأيقونة القديمة تماماً */
+svg:has(path[d^="M5.52377"]) path {
+    display: none !important;
+}
+
+/* 2. وضع أيقونة حقيبة التسوق الجديدة (Shopping Bag) باللون الأبيض */
+svg:has(path[d^="M5.52377"]) {
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z'></path><line x1='3' y1='6' x2='21' y2='6'></line><path d='M16 10a4 4 0 0 1-8 0'></path></svg>") !important;
+    background-repeat: no-repeat !important;
+    background-position: center !important;
+    background-size: contain !important;
+    width: 28px !important;
+    height: 28px !important;
+    display: inline-block !important;
+    transition: transform 0.2s ease-in-out !important;
+}
+
+/* 3. تأثير تفاعلي عند الوقوف بالماوس */
+svg:has(path[d^="M5.52377"]):hover {
+    transform: scale(1.1) translateY(-2px) !important;
+}
+
+/* 1. إخفاء أيقونة البحث القديمة تماماً بكل تفاصيلها */
+svg:has(path[d^="M9.739 1.5"]) path, 
+svg:has(path[d^="M9.739 1.5"]) g {
+    display: none !important;
+}
+
+/* 2. وضع أيقونة البحث الجديدة باللون الأبيض */
+svg:has(path[d^="M9.739 1.5"]) {
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><circle cx='11' cy='11' r='8'></circle><line x1='21' y1='21' x2='16.65' y2='16.65'></line></svg>") !important;
+    background-repeat: no-repeat !important;
+    background-position: center !important;
+    background-size: contain !important;
+    width: 22px !important;
+    height: 22px !important;
+    display: inline-block !important;
+    transition: all 0.2s ease !important;
+}
+
+/* 3. تأثير عند الوقوف بالماوس */
+svg:has(path[d^="M9.739 1.5"]):hover {
+    transform: scale(1.15) !important;
+    filter: drop-shadow(0 0 5px rgba(255,255,255,0.3));
+}
+
+/* 1. توحيد إخفاء الأيقونات القديمة */
+svg:has(path[d^="M5.52377"]) path,
+svg:has(path[d^="M9.739 1.5"]) path, 
+svg:has(path[d^="M9.739 1.5"]) g {
+    display: none !important;
+}
+
+/* 2. تنسيق أيقونة عربة التسوق (Shopping Bag) */
+svg:has(path[d^="M5.52377"]) {
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z'></path><line x1='3' y1='6' x2='21' y2='6'></line><path d='M16 10a4 4 0 0 1-8 0'></path></svg>") !important;
+    background-repeat: no-repeat !important;
+    background-position: center !important;
+    background-size: contain !important;
+    width: 26px !important;
+    height: 26px !important;
+    display: inline-block !important;
+    transition: transform 0.2s ease !important;
+}
+
+/* 3. تنسيق أيقونة البحث (Search) */
+svg:has(path[d^="M9.739 1.5"]) {
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><circle cx='11' cy='11' r='8'></circle><line x1='21' y1='21' x2='16.65' y2='16.65'></line></svg>") !important;
+    background-repeat: no-repeat !important;
+    background-position: center !important;
+    background-size: contain !important;
+    width: 26px !important;
+    height: 26px !important;
+    display: inline-block !important;
+    transition: transform 0.2s ease !important;
+}
+
+/* 4. تأثير الهوفر الموحد (تكبير بسيط) */
+svg:has(path[d^="M5.52377"]):hover,
+svg:has(path[d^="M9.739 1.5"]):hover {
+    transform: scale(1.1) !important;
+}
+
+/* 1. استهداف جميع صور المنتجات في الموقع بالكامل */
+img.animate-zoom-fade {
+    mix-blend-mode: multiply !important;
+    background-color: transparent !important;
+}
+
+/* 2. إخفاء المربع الرمادي اللي ورا أي صورة منتج */
+span.absolute.inset-0[style*="background-color"], 
+span.bg-\[\#f3f3f3\] {
+    display: none !important;
+}
+
+/* 3. تنظيف كروت المنتجات (الخلفية البيضاء والظل) */
+div.group.box-border.bg-white {
+    background-color: transparent !important;
+    background: none !important;
+    box-shadow: none !important;
+}
+
+/* 4. جدار حماية اللوجو (عشان ما يتأثرش بالكود اللي فوق) */
+header img, 
+.logo img, 
+a[href="/"] img,
+nav img {
+    mix-blend-mode: normal !important;
+    background-color: transparent !important;
+    display: inline-block !important;
+}
+
+/* 1. استهداف الزر وإزالة الخلفية البيضاء */
+button.bg-white:has(svg.scale-x-\[-1\]) {
+    background-color: transparent !important;
+    background: none !important;
+    border: none !important;
+    padding: 0 !important;
+}
+
+/* 2. تحويل لون خطوط الأيقونة (Path) إلى الأبيض */
+button:has(svg.scale-x-\[-1\]) svg path {
+    fill: white !important;
+}
+
+/* 3. تأثير بسيط عند الضغط (للموبايل) */
+button:has(svg.scale-x-\[-1\]):active {
+    opacity: 0.6;
+}
+
+/* 1. إخفاء مستطيلات التحميل (Skeleton Loaders) تماماً */
+rect[role="presentation"] {
+    display: none !important;
+    fill: transparent !important;
+    opacity: 0 !important;
+}
+
+/* 2. إخفاء الـ SVG اللي شايل تأثير الـ Animation */
+svg rect[style*="fill:url"] {
+    display: none !important;
+}
+
+/* 3. تنظيف أي خلفية متبقية في الحاوية اللي شايلاهم */
+.animate-pulse, 
+[class*="loading"], 
+[class*="skeleton"] {
+    background: transparent !important;
+    display: none !important;
+}
+
+/* 1. نقل الحاوية لليمين وتغيير اللون */
+span.absolute.top-3.left-3 {
+    left: auto !important;
+    right: 0.75rem !important;
+    background-color: #600000 !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    min-width: 60px !important;
+}
+
+/* 2. إخفاء النص القديم (Discount 33%) */
+span.absolute.top-3.left-3 {
+    font-size: 0 !important;
+}
+
+/* 3. كتابة النص الجديد (SALE) */
+span.absolute.top-3.left-3::after {
+    content: "SALE" !important;
+    font-size: 0.75rem !important;
+    color: white !important;
+    font-weight: bold !important;
+    visibility: visible !important;
+}
+
+/* 4. تعديل الحجم للموبايل (Media Query) لضمان الدقة */
+@media (min-width: 768px) {
+    span.absolute.top-3.left-3::after {
+        font-size: 0.875rem !important;
+    }
+}
+
+/* 1. الحاوية: التمركز أسفل المنتج وإلغاء التغبيش */
+.group div.absolute.bottom-2.right-2 {
+    left: 50% !important;
+    right: auto !important;
+    bottom: -35px !important;
+    transform: translateX(-50%) !important;
+    flex-direction: row !important;
+    width: 90% !important;
+    max-width: 180px !important;
+    background: transparent !important;
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+    display: flex !important;
+    gap: 12px !important;
+    z-index: 999 !important;
+    opacity: 1 !important;
+}
+
+/* 2. الأقسام: خلفية بيضاء صريحة */
+.group div.absolute.bottom-2.right-2 button {
+    flex: 1 !important;
+    background-color: #ffffff !important;
+    height: 46px !important;
+    border-radius: 12px !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1) !important;
+    border: none !important;
+}
+
+/* 3. إخفاء الأيقونة القديمة المكسورة */
+.group div.absolute.bottom-2.right-2 button svg {
+    display: none !important;
+}
+
+/* 4. وضع أيقونة عربة التسوق الجديدة (السلة) والعين */
+.group div.absolute.bottom-2.right-2 button:first-child::before {
+    content: "" !important;
+    width: 22px;
+    height: 22px;
+    background-color: #700000;
+    -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 24 24' stroke='currentColor'%3E%3Cpath stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M15 12a3 3 0 11-6 0 3 3 0 016 0z' /%3E%3Cpath stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z' /%3E%3C/svg%3E") no-repeat center;
+    mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 24 24' stroke='currentColor'%3E%3Cpath stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M15 12a3 3 0 11-6 0 3 3 0 016 0z' /%3E%3Cpath stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z' /%3E%3C/svg%3E") no-repeat center;
+}
+
+.group div.absolute.bottom-2.right-2 button:last-child::before {
+    content: "" !important;
+    width: 22px;
+    height: 22px;
+    background-color: #700000;
+    -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 24 24' stroke='currentColor'%3E%3Cpath stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z' /%3E%3C/svg%3E") no-repeat center;
+    mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 24 24' stroke='currentColor'%3E%3Cpath stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z' /%3E%3C/svg%3E") no-repeat center;
+}
+
+/* إزالة الجزء الشفاف والحواف والظل من الحاوية الكبيرة */
+.group div.absolute.bottom-2.right-2 {
+    background: transparent !important;
+    background-color: transparent !important;
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+    box-shadow: none !important;
+    border: none !important;
+    padding: 0 !important;
+}
+
+.group div.absolute.bottom-2.right-2 button {
+    background-color: #ffffff !important;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1) !important;
+}
+
+/* إخفاء الجزء المحدد تماماً ومنع ظهوره أو تأثيره على المساحة */
+#__next > div.flex.flex-1.flex-col > div.bg-white.sticky.top-0.w-full.z-30.md\:border-b.border-\[\#E2E2E2\].md\:shadow-\[0px_2px_4px_0px_\#667FA814\] > header > nav > div.hidden.lg\:block.transition-all.duration-\[300ms\].\[transition-timing-function\:cubic-bezier\(0\.52\,0\,0\.61\,0\.99\)\].mt-4 > div,
+nav div.hidden.lg\:block.mt-4 {
+    display: none !important;
+    visibility: hidden !important;
+    height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    opacity: 0 !important;
+    pointer-events: none !important;
+}
+
+/* إعدادات أساسية */
+* { 
+    -webkit-tap-highlight-color: transparent !important;
+}
+
+/* الفوتر الرئيسي */
+footer, .lg\:hidden {
+    position: relative !important;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    overflow-x: hidden !important;
+    background: #fff !important;
+    padding-top: 120px !important;
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+}
+
+footer > div {
+    max-width: 100% !important;
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+}
+
+/* تأثير الضباب في أول الفوتر فقط */
+footer::before, .lg\:hidden::after {
+    content: '' !important;
+    position: absolute !important;
+    top: 0 !important;
+    left: 0 !important;
+    right: 0 !important;
+    width: 100% !important;
+    height: 150px !important;
+    background: linear-gradient(to bottom, transparent, rgba(112, 0, 0, 0.6)) !important;
+    filter: blur(40px) !important;
+    pointer-events: none !important;
+    z-index: 1 !important;
+    backdrop-filter: none !important;
+}
+
+/* إزالة blur من باقي العناصر */
+.lg\:hidden > *,
+.lg\:hidden .space-y-6,
+.lg\:hidden .space-y-4,
+.flex-shrink-0.w-10.h-10 {
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+    filter: none !important;
+    box-shadow: none !important;
+}
+
+/* الترتيب 1: اللوجو */
+.lg\:hidden > div:nth-child(1) {
+    order: 1 !important;
+    display: flex !important;
+    justify-content: center !important;
+    width: 100% !important;
+    min-height: 100px !important;
+    background-image: url("https://lh3.googleusercontent.com/d/1pFb4-3-w_vGFeofZAJssFcHUGNl95dSE") !important;
+    background-size: contain !important;
+    background-repeat: no-repeat !important;
+    background-position: center !important;
+    transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1) !important;
+    cursor: pointer !important;
+    z-index: 2 !important;
+    position: relative !important;
+}
+
+.lg\:hidden > div:nth-child(1):active { 
+    transform: scale(0.92) !important; 
+}
+
+.lg\:hidden > div:nth-child(1) > * { 
+    display: none !important; 
+}
+
+/* الترتيب 2: أيقونات السوشيال ميديا */
+.lg\:hidden > div:last-child, 
+.flex.flex-wrap.gap-3, 
+.flex.flex-col.gap-6.mt-6 {
+    order: 2 !important;
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+    width: 100% !important;
+    margin: 20px 0 !important;
+    padding: 0 !important;
+    z-index: 2 !important;
+    position: relative !important;
+}
+
+.lg\:hidden a {
+    display: flex !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), opacity 0.2s ease !important;
+}
+
+.lg\:hidden a:active {
+    transform: scale(0.75) rotate(10deg) !important;
+    opacity: 0.7 !important;
+}
+
+/* الترتيب 3: رابط Contact Us */
+.lg\:hidden > div:nth-child(1)::after {
+    content: "Contact Us" !important;
+    position: absolute !important;
+    bottom: -40px !important;
+    left: 50% !important;
+    transform: translateX(-50%) !important;
+    font-size: 15px !important;
+    font-weight: 600 !important;
+    color: #333 !important;
+    text-decoration: underline !important;
+    cursor: pointer !important;
+    transition: all 0.3s cubic-bezier(0.34, 1.56, 0.64, 1) !important;
+    z-index: 3 !important;
+    padding: 8px 16px !important;
+}
+
+.lg\:hidden > div:nth-child(1):active::after {
+    opacity: 0.5 !important;
+    transform: translateX(-50%) scale(0.9) !important;
+}
+
+/* معلومات الاتصال */
+.lg\:hidden .space-y-6 {
+    width: 100% !important;
+    padding: 0 20px !important;
+}
+
+/* الترتيب 4 و 5: القوائم */
+.lg\:hidden > div:nth-child(2) { order: 4 !important; }
+.lg\:hidden > div:nth-child(3) { order: 5 !important; }
+
+.lg\:hidden > div.border-t {
+    display: block !important;
+    width: 100% !important;
+    margin-left: 0 !important;
+    margin-top: 15px !important;
+    border: none !important;
+    border-top: 1px solid rgba(0, 0, 0, 0.05) !important;
+    z-index: 2 !important;
+    position: relative !important;
+}
+
+/* أزرار القوائم */
+#headlessui-disclosure-button-\:Rkqham\:, 
+#headlessui-disclosure-button-\:Rsqham\: {
+    display: flex !important;
+    flex-direction: row !important;
+    justify-content: space-between !important;
+    align-items: center !important;
+    width: 100% !important;
+    padding: 22px 25px !important;
+    background: #fff !important;
+    direction: ltr !important;
+    transition: all 0.3s cubic-bezier(0.34, 1.56, 0.64, 1) !important;
+    cursor: pointer !important;
+}
+
+#headlessui-disclosure-button-\:Rkqham\::active, 
+#headlessui-disclosure-button-\:Rsqham\::active {
+    background-color: #f5f5f5 !important;
+    padding-left: 35px !important;
+    transform: scale(0.98) !important;
+}
+
+/* مسميات القوائم */
+#headlessui-disclosure-button-\:Rkqham\: h3,
+#headlessui-disclosure-button-\:Rsqham\: h3 { 
+    font-size: 0 !important; 
+}
+
+#headlessui-disclosure-button-\:Rkqham\: h3::before { 
+    content: "Help" !important; 
+    font-size: 17px !important; 
+    font-weight: 700 !important;
+    color: #333 !important;
+}
+
+#headlessui-disclosure-button-\:Rsqham\: h3::before { 
+    content: "Sign Up For Email" !important; 
+    font-size: 17px !important; 
+    font-weight: 700 !important;
+    color: #333 !important;
+}
+
+/* السهم */
+#headlessui-disclosure-button-\:Rkqham\: svg,
+#headlessui-disclosure-button-\:Rsqham\: svg {
+    transform: rotate(-90deg) !important;
+    width: 20px !important;
+    height: 20px !important;
+    transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1) !important;
+    color: #333 !important;
+}
+
+#headlessui-disclosure-button-\:Rkqham\::active svg,
+#headlessui-disclosure-button-\:Rsqham\::active svg {
+    transform: rotate(-90deg) translateX(8px) !important;
+}
+
+button[aria-expanded="true"] svg {
+    transform: rotate(0deg) !important;
+}
+
+/* محتوى القوائم */
+[id^="headlessui-disclosure-panel-"] { 
+    display: none !important; 
+}
+
+[id^="headlessui-disclosure-panel-"][data-headlessui-state="open"] {
+    display: block !important;
+    padding: 15px 25px 25px !important;
+    background: #fafafa !important;
+    animation: slideDown 0.3s ease-out !important;
+}
+
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* 1. إخفاء الأيقونة القديمة والنقطة الرمادية تماماً */
+button.bg-white.py-2.lg\:hidden svg,
+button.bg-white.py-2.lg\:hidden span {
+    display: none !important;
+}
+
+/* 2. تحويل الزر لمساحة شفافة وبناء الأيقونة الجديدة داخله */
+button.bg-white.py-2.lg\:hidden {
+    background: transparent !important;
+    background-color: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+    width: 40px !important;  /* مساحة لمس الزر */
+    height: 40px !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    position: relative !important;
+    cursor: pointer !important;
+}
+
+/* 3. رسم الثلاث شرط (الأيقونة الجديدة) */
+/* الشرطة اللي في النص */
+button.bg-white.py-2.lg\:hidden::before {
+    content: "" !important;
+    position: absolute !important;
+    width: 22px !important; /* طول الشرطة */
+    height: 2px !important; /* سمك الشرطة */
+    background-color: #ffffff !important; /* لون أبيض */
+    border-radius: 2px !important;
+    transition: all 0.3s ease !important;
+    /* رسم الشرطة اللي فوق واللي تحت باستخدام الظل */
+    box-shadow: 0 -7px 0 #ffffff, 0 7px 0 #ffffff !important;
+}
+
+/* 4. ضبط ترتيب الهيدر عشان الأيقونة الجديدة تظهر في مكانها الصح (اليسار) */
+@media (max-width: 1024px) {
+    .default_header_container > div {
+        display: flex !important;
+        flex-direction: row !important; /* ترتيب أفقي */
+        justify-content: space-between !important;
+        align-items: center !important;
+    }
+
+    /* ترتيب العناصر: منيو (1) - لوجو (2) - أيقونات (3) */
+    .flex-1.flex.items-center.gap-3 { 
+        order: 1 !important; 
+        flex: 1 !important;
+        justify-content: flex-start !important;
+    }
+    
+    .default_header_logo { 
+        order: 2 !important; 
+        flex: 2 !important; 
+        display: flex !important;
+        justify-content: center !important;
+    }
+
+    .ms-auto.flex.items-center.flex-1.justify-end { 
+        order: 3 !important; 
+        flex: 1 !important;
+        justify-content: flex-end !important;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+/* 1. التخلص من أي أثر للنقطة الرمادية في الزر */
+button.bg-white.py-2.lg\:hidden {
+    background: transparent !important;
+    background-color: transparent !important;
+    border: none !important;
+    border-radius: 0 !important; /* لضمان أن النقطة ليست حواف دائرية */
+    box-shadow: none !important;
+    outline: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    width: 35px !important;
+    height: 35px !important;
+    min-width: unset !important;
+    min-height: unset !important;
+    appearance: none !important;
+    -webkit-appearance: none !important;
+}
+
+/* 2. مسح أي عناصر وهمية (هنا السر غالباً) */
+button.bg-white.py-2.lg\:hidden::before,
+button.bg-white.py-2.lg\:hidden::after {
+    content: none !important; /* مسح الأشكال القديمة */
+    display: none !important;
+}
+
+/* 3. إخفاء المحتوى الداخلي (الأيقونة القديمة والنصوص) */
+button.bg-white.py-2.lg\:hidden * {
+    display: none !important;
+}
+
+/* 4. بناء أيقونة المنيو (3 شرطات) بطريقة جديدة "جوة سبان" عشان نضمن النظافة */
+button.bg-white.py-2.lg\:hidden {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    /* رسم الشرطة الوسطى مباشرة كخلفية للزر نفسه لكن بحجم محدد */
+    background-image: linear-gradient(#ffffff, #ffffff), 
+                      linear-gradient(#ffffff, #ffffff), 
+                      linear-gradient(#ffffff, #ffffff) !important;
+    background-position: center center, 
+                        center calc(50% - 8px), 
+                        center calc(50% + 8px) !important;
+    background-size: 24px 2px !important; /* طول وعرض الشرطة */
+    background-repeat: no-repeat !important;
+}
+
+/* 5. التأكد من نظافة خلفية الهيدر */
+.flex-1.flex.items-center.gap-3 {
+    background: transparent !important;
+}
+
+/* إزالة أي Skeleton Loader (مربعات التحميل الرمادية) */
+[class*="animate-pulse"], 
+.bg-[#f3f3f3],
+span.absolute.inset-0 {
+    display: none !important;
+}
+
+
+
+
+
+
+
+
+/* إخفاء روابط سياسة الاستبدال والشحن تماماً من الهيدر */
+.default_header_container .hidden.lg\:block.mt-4, 
+.default_header_container div.flex.justify-center.items-center.gap-8 {
+    display: none !important;
+    visibility: hidden !important;
+    height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    pointer-events: none !important;
+}
+
+
+
+
+
+
+
+
+
+
+
+/* 1. إظهار المنتجات التي تعاني من مشكلة الشفافية */
+div[style*="opacity: 0.01"], 
+.animate-slideIn {
+    opacity: 1 !important;
+    visibility: visible !important;
+}
+
+/* 2. منع ظهور أي أعمدة جانبية أو أشرطة تمرير تغطي المنتجات */
+.flex.flex-row.overflow-x-auto {
+    overflow-x: visible !important; /* السماح بعرض المنتجات بالكامل */
+    overflow-y: hidden !important;
+    scrollbar-width: none !important; /* لإخفاء الشريط في فايرفوكس */
+    -ms-overflow-style: none !important;  /* لإخفاء الشريط في إيدج */
+}
+
+/* إخفاء شريط التمرير في كروم وسفاري */
+.flex.flex-row.overflow-x-auto::-webkit-scrollbar {
+    display: none !important;
+}
+
+/* 3. التأكد من أن الحاوية الرئيسية لا تضغط المحتوى لليمين */
+.content_container {
+    max-width: 100% !important;
+    overflow: hidden !important;
+}
+
+/* 4. إزالة أي عناصر SVG زخرفية قد تكون هي "العمود" المزعج */
+h3.home_section_top_title svg {
+    display: none !important;
+}
+
+
+
+
+
+
+
+
+
+
+
+/* 1. تصفير شامل لكل الهوامش الجانبية التي تسبب الحواف */
+html, body {
+    margin: 0 !important;
+    padding: 0 !important;
+    overflow-x: hidden !important; /* لمنع ظهور شريط تمرير عرضي */
+    width: 100% !important;
+}
+
+/* 2. جعل الحاوية الرئيسية تمتد لعرض الشاشة الكامل */
+.content_container, 
+main, 
+.max-w-7xl, 
+.mx-auto {
+    max-width: 100% !important;
+    width: 100% !important;
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+}
+
+/* 3. تنظيف الفوتر من الإزاحة (التي تظهر كحواف بيضاء أو حمراء) */
+footer, .lg\:hidden {
+    padding-top: 20px !important; /* تقليل الـ 120px القديمة */
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+    margin: 0 !important;
+    width: 100% !important;
+    left: 0 !important;
+}
+
+/* 4. إلغاء تأثير الـ Blur تماماً لأنه يتمدد خارج الحدود ويصنع حواف وهمية */
+footer::before, 
+.lg\:hidden::after, 
+[class*="blur"] {
+    display: none !important;
+    filter: none !important;
+    backdrop-filter: none !important;
+}
+
+/* 5. ضبط شبكة المنتجات لتملأ العرض المتاح دون ترك مسافات جانبية كبيرة */
+.home_products_grid_container {
+    padding: 10px !important;
+    gap: 10px !important;
+    margin: 0 !important;
+    width: 100% !important;
+}
+
+/* 6. إزالة أي "Outline" أو "Border" مخفي في الهيدر */
+header {
+    border: none !important;
+    box-shadow: none !important;
+    width: 100% !important;
+}
+
+
+
+
+
+
+.max-w-7xl {
+    max-width: 100% !important;
+    padding: 0 !important;
+}
